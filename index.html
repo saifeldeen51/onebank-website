@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" data-native><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>onebank: pick it up</title>
+<meta name="description" content="One card, live in your hands, and the working app behind it. Turn it, tap it, freeze it, put your name on it.">
+<link rel="icon" href="assets/img/favicon.svg"><link rel="stylesheet" href="css/base.css?v=5"><link rel="stylesheet" href="css/phone.css?v=5"><link rel="stylesheet" href="css/object.css?v=5">
+</head><body>
+<a class="logo top-l" href="#pick" aria-label="onebank"></a>
+<button class="btn top-r" id="cta" data-ar="افتح حساب">Open an account</button>
+<nav class="rail" aria-label="Around the card" data-ar-label="حوالين الكارت"><a href="#front" data-ar="الوش">Front</a><a href="#edge" data-ar="الحرف">Edge</a><a href="#back" data-ar="الضهر">Back</a><a href="#rest" data-ar="التطبيق">App</a><a href="#tap" data-ar="الدفع">Tap</a><a href="#freeze" data-ar="التجميد">Freeze</a><a href="#yours" data-ar="بتاعك">Yours</a></nav>
+<div class="stage" id="stage" aria-hidden="true"><img class="poster" src="assets/seq/cards/08-aura/012.webp" alt=""><canvas id="cv"></canvas><svg id="lines"><path/><path/><path/></svg><div class="rip"><i></i><i></i><i></i></div></div>
+<div class="ph wait" id="ph" role="group" aria-label="A working onebank app" data-ar-label="تطبيق onebank شغّال"><div class="scr"><div class="app"></div><div class="fg" aria-hidden="true"></div><div class="isl" role="status"><span></span></div></div></div>
+<main>
+<section id="pick" class="s"><h1 data-ar="<span>امسك</span><span>الكارت</span>"><span>Pick</span><span>it up</span></h1><p class="hint" data-ar="اسحب الكارت ولفّه زي ما تحب">Drag the card. Turn it any way you like.</p></section>
+<section id="front" class="s"><h2 class="sr" data-ar="وش الكارت">The front</h2>
+ <div class="call" data-c="0"><b data-ar="الشريحة">The chip</b><p data-ar="للمكن اللي لسه عايز يمسك الكارت.">For machines that still want to hold it.</p></div>
+ <div class="call" data-c="1"><b data-ar="من غير لمس">Contactless</b><p data-ar="للمكن اللي مش عايز.">For the ones that don’t.</p></div>
+ <div class="call" data-c="2"><b data-ar="التشطيب">The finish</b><p id="fin"></p></div></section>
+<section id="edge" class="s"><h2 data-ar="<span>ده الفرع</span><span>كله.</span>"><span>This is the</span><span>whole branch.</span></h2><p data-ar="مفيش طابور، ولا رقم انتظار، ولا «تعالى بكرة». الباقي كله في التطبيق.">No queue, no ticket number, no “come back tomorrow”. Everything else is in the app.</p></section>
+<section id="back" class="s"><div><h2 data-ar="مفيش أرقام في الضهر.">No numbers back here.</h2><p data-ar="رقم الكارت في التطبيق، مش مطبوع عليه. فلو حد صوّر كارتك، يبقى معاه صورة كارت وبس.">The card number lives in the app, not on the plastic. Someone who photographs your card has a photograph of a card.</p></div></section>
+<section id="rest" class="s"><div><h2 data-ar="والباقي هنا.">Here’s the rest.</h2><p data-ar="الموبايل ده شغّال بجد، دوس على أي حاجة فيه. الفلوس بس اللي تمثيل.">This phone works, so press anything on it. Only the money is pretend.</p>
+ <ol class="todo"><li data-m="num"><button data-v="card"><i></i><span data-ar="اكشف رقم الكارت">Find the card number</span></button></li><li data-m="send"><button data-v="send"><i></i><span data-ar="ابعت 750 لمريم">Send Mariam 750</span></button></li><li data-m="split"><button data-v="split"><i></i><span data-ar="اقسم عشا الخميس">Split Thursday’s dinner</span></button></li><li data-m="save"><button data-v="save"><i></i><span data-ar="حوّش لدهب">Feed the Dahab jar</span></button></li></ol></div></section>
+<section id="tap" class="s"><div><h2 data-ar="المس. وامشي.">Tap. Walk off.</h2><p data-ar="بص على الموبايل. بيعرف قبل الإيصال.">Watch the phone. It knows before the receipt does.</p><button class="btn" id="pay" data-ar="ادفع<i></i>">Tap to pay<i></i></button><ol id="slip" aria-live="polite"></ol></div></section>
+<section id="freeze" class="s"><div><h2 id="fh"></h2><p id="fp"></p><button class="sl" id="ice" role="switch" aria-checked="false"><i></i><span></span></button></div></section>
+<section id="yours" class="s"><div class="who"><label for="nm" data-ar="اكتب اسمك عليه">Put your name on it</label><input id="nm" maxlength="22" autocomplete="off" spellcheck="false"></div><div class="fins" role="group" aria-label="Finish" data-ar-label="التشطيب"></div><button class="btn" id="take" data-ar="افتح حسابي<i></i>">Open my account<i></i></button></section>
+</main>
+<script src="js/logo.js?v=5"></script><script src="js/core.js?v=5"></script><script src="js/live.min.js?v=5"></script><script src="js/phone.js?v=5"></script><script src="js/object.js?v=5"></script>
+</body></html>

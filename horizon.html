@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-native><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>onebank: nowhere near a branch</title>
+<meta name="description" content="Your whole bank in the app, wherever you happen to be.">
+<link rel="icon" href="assets/img/favicon.svg"><link rel="stylesheet" href="css/base.css?v=5"><link rel="stylesheet" href="css/light.css?v=5"><link rel="stylesheet" href="css/horizon.css?v=5">
+<link rel="preload" as="image" href="assets/place/sea.webp" media="(min-aspect-ratio:1/1)"><link rel="preload" as="image" href="assets/place/sea-m.webp" media="(max-aspect-ratio:1/1)">
+</head><body>
+<header class="nav"><a class="logo" href="#top" aria-label="onebank"></a><a href="#do" data-ar="بتعمل إيه">What it does</a><a href="#cards" data-ar="الكروت">Cards</a><a href="#ask" data-ar="أسئلة">Questions</a><button class="btn" data-open data-ar="افتح حساب">Open an account</button></header>
+<main id="top">
+<section class="worlds" id="worlds">
+ <div class="pin">
+  <div class="wo" data-w="0"><picture><source media="(max-aspect-ratio:1/1)" srcset="assets/place/sea-m.webp"><img src="assets/place/sea.webp" alt="A blue onebank card standing in the open sea" fetchpriority="high"></picture></div>
+  <div class="wo" data-w="1"><picture><source media="(max-aspect-ratio:1/1)" srcset="assets/place/dunes-m.webp"><img src="assets/place/dunes.webp" alt="A glass jar of coins standing in the desert"></picture></div>
+  <div class="wo" data-w="2"><picture><source media="(max-aspect-ratio:1/1)" srcset="assets/place/night-m.webp"><img src="assets/place/night.webp" alt="Two round moons, one above the other, over a night sea"></picture></div>
+  <div class="t" data-t="0"><h1 data-ar="بعيد عن أي فرع">Nowhere near a branch</h1><div><p data-ar="أول بنك ديجيتال بالكامل في مصر. الحساب كله في موبايلك، مكان ما تكون.">Egypt’s first fully digital bank. Your whole account is on your phone, wherever that is.</p><button class="btn" data-open data-ar="افتح حساب<i></i>">Open an account<i></i></button></div></div>
+  <div class="t" data-t="1"><h2 data-ar="حوّش لمكان بعيد">Save for somewhere far</h2><div><p data-ar="سمّي البرطمان، وحط فيه اللي تقدر عليه. دوس وجرّب.">Name a jar and drop in whatever you can. Tap the amount to try it.</p></div></div>
+  <div class="t" data-t="2"><h2 data-ar="صاحي الساعة 2:47">Awake at 2:47 am</h2><div><p data-ar="الكارت مش لاقيه؟ جمّده دلوقتي. ولما تلاقيه، فكّه.">Can’t find your card? Freeze it now. Unfreeze it when it turns up.</p></div></div>
+  <div class="fr" id="fr">
+   <div class="p" data-p="0"><span data-ar="الحساب الأساسي">Main account</span><strong><small data-ar="ج.م">EGP</small> <b class="num">12,450</b></strong><div class="b"><button data-tip="0" data-ar="ابعت">Send</button><button data-tip="1" data-ar="اقسم">Split</button><button data-tip="2" data-ar="ادفع">Pay</button></div></div>
+   <div class="p" data-p="1"><span data-ar="برطمان سيوة">Siwa trip jar</span><strong><small data-ar="ج.م">EGP</small> <b class="num" id="jar">6,400</b></strong><em><i id="jbar"></i></em><div class="b"><button data-add="250" class="num">+250</button><button data-add="500" class="num">+500</button></div></div>
+   <div class="p" data-p="2"><span data-ar="كارت أورا">Aura card</span><strong id="cs"></strong><div class="b"><button id="fz" aria-pressed="false" data-ar="جمّد الكارت">Freeze card</button></div></div>
+  </div>
+  <div class="pg" role="group" aria-label="Places"><button aria-label="Sea" data-ar-label="البحر"></button><button aria-label="Desert" data-ar-label="الصحرا"></button><button aria-label="Night" data-ar-label="الليل"></button></div>
+ </div>
+</section>
+<section class="do" id="do"><h2 data-ar="كل اللي كنت بتقف له طابور">Everything you used to queue for</h2>
+ <div class="tiles">
+  <article class="a"><img src="assets/still/send.webp" alt="" loading="lazy"><h3 data-ar="ابعت">Send</h3><p data-ar="لأي حد، من غير طابور ولا ورق.">To anyone. No queue, no paperwork.</p></article>
+  <article class="b"><img src="assets/still/split.webp" alt="" loading="lazy"><h3 data-ar="اقسم">Split</h3><p data-ar="الحساب عليكم كلكم، بالتساوي.">Tea for two, or dinner for ten.</p></article>
+  <article class="c"><img src="assets/still/secure.webp" alt="" loading="lazy"><h3 data-ar="اقفل">Lock</h3><p data-ar="كارتك ضاع؟ اقفله في ثانية.">Lost your card? Freeze it in a second.</p></article>
+  <article class="d"><img src="assets/still/grow.webp" alt="" loading="lazy"><h3 data-ar="كبّر">Grow</h3><p data-ar="شوف فلوسك رايحة فين، وبتكبر إزاي.">See where your money goes, and where it could.</p></article>
+ </div>
+</section>
+<section class="cards" id="cards"><div class="tabs" role="tablist" aria-label="Cards" data-ar-label="الكروت"></div><div class="stage"><h2 id="cname"></h2><img id="cimg" alt=""></div><button class="btn" id="cbtn" data-ar="عايز ده<i></i>">I’ll take this one<i></i></button></section>
+<section class="ask faq" id="ask"><h2 data-ar="قبل ما تسأل">Before you ask</h2><div>
+ <details name="q"><summary data-ar="يعني مفيش فروع خالص؟">Really no branches at all?</summary><p data-ar="خالص. بتفتح حسابك وبتديره كله من التطبيق.">None. You open your account and run all of it from the app.</p></details>
+ <details name="q"><summary data-ar="محتاج إيه عشان أبدأ؟">What do I need to start?</summary><p data-ar="موبايلك. ابدأ من هنا باسمك ورقمك، والتطبيق هيقولك الباقي خطوة خطوة.">Your phone. Start here with your name and number, and the app walks you through the rest.</p></details>
+ <details name="q"><summary data-ar="لو كارتي ضاع؟">What if I lose my card?</summary><p data-ar="جمّده من التطبيق في ساعتها. لقيته؟ فكّه بنفس الزرار.">Freeze it in the app right away. Found it? The same button turns it back on.</p></details>
+ <details name="q"><summary data-ar="أقدر أختار شكل الكارت؟">Can I choose how my card looks?</summary><p data-ar="آه، عندك سبع أشكال، من المعدن للإزاز.">Yes. There are seven, from metal to frosted glass.</p></details>
+</div></section>
+<section class="end"><h2 data-ar="خد البنك معاك">Take the bank with you</h2><button class="btn" data-open data-ar="افتح حساب<i></i>">Open an account<i></i></button><img src="assets/still/garden.webp" alt="" loading="lazy">
+<footer class="ft"><span class="logo" aria-hidden="true"></span><a href="https://www.onebank.eg/" data-ar="عن البنك">About us</a><a href="https://www.onebank.eg/" data-ar="كلمنا">Contact us</a><a href="https://www.onebank.eg/" data-ar="الخصوصية">Privacy policy</a><a href="https://www.onebank.eg/" data-ar="الشروط">Terms &amp; conditions</a></footer></section>
+</main>
+<script src="js/logo.js?v=5"></script><script src="js/core.js?v=5"></script><script src="js/horizon.js?v=5"></script>
+</body></html>

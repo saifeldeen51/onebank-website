@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-native data-nocard><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>onebank: money in hand</title>
+<meta name="description" content="Your money, loose in your hands. Throw it, split it, pour it, freeze it.">
+<link rel="icon" href="assets/img/favicon.svg"><link rel="stylesheet" href="css/base.css?v=5"><link rel="stylesheet" href="css/phone.css?v=5"><link rel="stylesheet" href="css/object.css?v=5"><link rel="stylesheet" href="css/cash.css?v=7">
+</head><body>
+<a class="logo top-l" href="#grab" aria-label="onebank"></a>
+<button class="btn top-r" id="cta" data-ar="افتح حساب">Open an account</button>
+<nav class="rail" aria-label="What you can do with it" data-ar-label="تعمل بيها إيه"><a href="#throw" data-ar="احدف">Throw</a><a href="#split" data-ar="اقسم">Split</a><a href="#pour" data-ar="حوّش">Save</a><a href="#rest" data-ar="التطبيق">App</a><a href="#tap" data-ar="ادفع">Pay</a><a href="#freeze" data-ar="جمّد">Freeze</a><a href="#yours" data-ar="بتاعتك">Yours</a></nav>
+<div class="stage" id="stage" aria-hidden="true"><canvas id="cv"></canvas><div class="rip"><i></i><i></i><i></i></div></div>
+<div id="tags" aria-hidden="true"></div><div id="grip" aria-hidden="true"></div>
+<div class="ph" id="ph" role="group" aria-label="A working onebank app" data-ar-label="تطبيق onebank شغّال"><div class="scr"><div class="app"></div><div class="fg" aria-hidden="true"></div><div class="isl" role="status"><span></span></div></div></div>
+<main>
+<section id="grab" class="s"><h1 class="lens" data-ar="<span>فلوسك</span><span>في إيدك</span>"><span>Money</span><span>in hand</span></h1><p class="hint" data-ar="امسكها وشدّها. دي فلوسك.">Grab it. Stretch it. It’s your money.</p></section>
+<section id="throw" class="s"><div><h2 class="lens" data-ar="احدفها على حد.">Throw it at someone.</h2><p id="tp" aria-live="polite"></p><div class="names"></div></div></section>
+<section id="split" class="s"><div><h2 class="lens" data-ar="قسّمها على الكل.">Break it up.</h2><p data-ar="عشا الخميس بـ 1,260. محدش هيطلّع الآلة الحاسبة.">1,260 for Thursday’s dinner. Nobody does maths at the table.</p><div class="ways"><button data-n="-1" aria-label="Fewer people" data-ar-label="ناس أقل">−</button><output id="ways" aria-live="polite"></output><button data-n="1" aria-label="More people" data-ar-label="ناس أكتر">+</button></div></div></section>
+<section id="pour" class="s"><div class="lens"><h2 data-ar="الصفحة دي حصّالة.">This page is a jar.</h2><strong class="num" id="jn">3,200</strong></div><div class="over"><p id="jp"></p><button class="btn" id="fill"></button></div></section>
+<section id="rest" class="s"><div><h2 data-ar="وكله بيدخل هنا.">It all fits in here.</h2><p data-ar="الموبايل ده شغّال بجد، دوس على أي حاجة فيه. الفلوس بس اللي تمثيل.">This phone works, so press anything on it. Only the money is pretend.</p>
+ <ol class="todo"><li data-m="send"><button data-v="send"><i></i><span data-ar="ابعت 750 لمريم">Send Mariam 750</span></button></li><li data-m="split"><button data-v="split"><i></i><span data-ar="اقسم عشا الخميس">Split Thursday’s dinner</span></button></li><li data-m="save"><button data-v="save"><i></i><span data-ar="حوّش لدهب">Feed the Dahab jar</span></button></li><li data-m="lock"><button data-v="lock"><i></i><span data-ar="جمّد كل حاجة">Freeze the lot</span></button></li></ol></div></section>
+<section id="tap" class="s"><div><h2 data-ar="سيب المحفظة في البيت.">Leave the wallet at home.</h2><p data-ar="موبايلك على الكاشير، والمبلغ بيطلع لوحده. وانت تمشي.">Phone to the till, the right amount jumps out, and you walk off.</p><button class="btn" id="pay"></button><ol id="slip" aria-live="polite"></ol></div></section>
+<section id="freeze" class="s"><div><h2 id="fh"></h2><p id="fp"></p><button class="sl" id="ice" role="switch" aria-checked="false"><i></i><span></span></button></div></section>
+<section id="yours" class="s"><div class="who"><label for="nm" data-ar="الفلوس دي بتاعة مين؟">Whose money is this?</label><input id="nm" maxlength="14" autocomplete="off" spellcheck="false"></div><div class="fins" role="group" aria-label="Colour" data-ar-label="اللون"></div><button class="btn" id="take" data-ar="افتح حسابي<i></i>">Open my account<i></i></button></section>
+</main>
+<script src="js/logo.js?v=5"></script><script src="js/core.js?v=5"></script><script src="js/liquid.js?v=7"></script><script src="js/cash-phone.js?v=5"></script><script src="js/cash.js?v=9"></script>
+</body></html>

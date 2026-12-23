@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>onebank: try it before you open it</title>
+<meta name="description" content="A working onebank app on the page. Send, split, save and freeze a card before you open an account.">
+<link rel="icon" href="assets/img/favicon.svg"><link rel="stylesheet" href="css/base.css?v=5"><link rel="stylesheet" href="css/play.css?v=5">
+</head><body>
+<header class="top"><a class="logo" href="#top" aria-label="onebank"></a><nav><a href="#studio" data-ar="الكروت">Cards</a><a href="#jar" data-ar="التحويش">Saving</a><button class="btn" data-open data-ar="افتح حساب">Open an account</button></nav></header>
+<main id="top">
+<section class="desk">
+ <div class="say"><h1 data-ar="جرّب البنك<br>قبل ما تفتحه">Try the bank before you open it</h1><p data-ar="الموبايل ده شغّال. ابعت، اقسم، حوّش. الفلوس مش حقيقية، والإحساس حقيقي.">This phone works. Send, split, save. The money is pretend, the feeling isn’t.</p>
+ <ol class="todo"><li data-m="send"><button data-go="send"><i></i><span data-ar="ابعت 750 جنيه لمريم">Send Mariam EGP 750</span></button></li><li data-m="split"><button data-go="split"><i></i><span data-ar="اقسم حساب العشا">Split the dinner bill</span></button></li><li data-m="save"><button data-go="save"><i></i><span data-ar="حط فلوس في برطمان الساحل">Feed the Sahel jar</span></button></li><li data-m="freeze"><button data-go="card"><i></i><span data-ar="جمّد كارتك">Freeze your card</span></button></li></ol></div>
+ <div class="phone"><div class="scr" id="app"></div><div class="isl"></div></div>
+ <div class="live" aria-live="polite"></div>
+ <div class="props" aria-hidden="true"><canvas data-l="send"></canvas><canvas data-l="save"></canvas><canvas data-l="split"></canvas></div>
+</section>
+<section class="studio" id="studio"><h2 data-ar="لفّه في النور">Turn it in the light</h2><div class="turn"><canvas id="tt" role="img" aria-label="Card, drag to turn"></canvas></div><div class="dots" role="group" aria-label="Cards"></div><button class="btn" id="mine" data-ar="عايز ده<i></i>">I want this one<i></i></button></section>
+<section class="jar" id="jar"><canvas id="jarcv" aria-hidden="true"></canvas><div class="calc"><h2 data-ar="شوية كل شهر">A little, every month</h2>
+<label for="amt"><span data-ar="كل شهر">Every month</span><output class="num" id="amto"></output></label><input id="amt" type="range" min="200" max="10000" step="100" value="1500">
+<label for="mon"><span data-ar="لمدة">For</span><output id="mono"></output></label><input id="mon" type="range" min="3" max="36" step="1" value="12">
+<div class="sum"><span data-ar="هتلاقي معاك">You’ll have put aside</span><strong class="num" id="sum"></strong><small data-ar="ده مجموع اللي حوّشته بس، من غير أي عائد.">That’s only what you put in, before any return.</small></div></div></section>
+<section class="fin"><h2 data-ar="عجبك؟<br>ده بيستناك.">Liked it?<br>The real one’s waiting.</h2><button class="btn" data-open data-ar="افتح حساب<i></i>">Open an account<i></i></button><footer><nav><a href="https://www.onebank.eg/" data-ar="عن البنك">About us</a><a href="https://www.onebank.eg/" data-ar="الأخبار">News</a><a href="https://www.onebank.eg/" data-ar="كلمنا">Contact us</a><a href="https://www.onebank.eg/" data-ar="الخصوصية">Privacy policy</a><a href="https://www.onebank.eg/" data-ar="الشروط">Terms &amp; conditions</a></nav></footer></section>
+</main>
+<script src="js/lenis.min.js?v=5"></script><script src="js/logo.js?v=5"></script><script src="js/core.js?v=5"></script><script src="js/play.js?v=5"></script>
+</body></html>
